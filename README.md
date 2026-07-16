@@ -1,5 +1,8 @@
 # PDFTk GUI
 
+![PDFTk Gui](./PDFTk_Gui-v2.0.png)
+
+
 A Windows Forms GUI wrapper for **PDFtk** (PDF Toolkit). Provides a visual interface for joining and extracting pages from PDF files using pdftk.exe.
 
 ## Features
