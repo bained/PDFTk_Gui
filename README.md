@@ -47,7 +47,7 @@ After compilation, make sure the following files are present in the output direc
 
 ## Installation
 
-1. Build from source (see above) or download the latest release.
+1. [Download the latest release](https://github.com/bained/PDFTk_Gui/releases/latest) or build from source (see above). The release ZIP already contains `PDFTk_Gui.exe`, `pdftk.exe`, `libiconv2.dll` and `pdf_icon.ico`.
 2. Copy `pdftk.exe`, `libiconv2.dll` and `pdf_icon.ico` to the same folder as `PDFTk_Gui.exe`.
 3. Run `PDFTk_Gui.exe`.
 
