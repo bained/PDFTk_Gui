@@ -1,5 +1,10 @@
 # PDFTk GUI
 
+[![Latest Release](https://img.shields.io/github/v/release/bained/PDFTk_Gui?label=latest%20release&color=blue)](https://github.com/bained/PDFTk_Gui/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/bained/PDFTk_Gui/total?label=downloads)](https://github.com/bained/PDFTk_Gui/releases)
+
+📥 **Download the latest version: [PDFTk_Gui – Latest Release](https://github.com/bained/PDFTk_Gui/releases/latest)** (no installation required – just extract the ZIP and run `PDFTk_Gui.exe`)
+
 ![PDFTk Gui](./PDFTk_Gui-v2.0.png)
 
 
