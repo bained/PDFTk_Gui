@@ -21,6 +21,7 @@ A Windows Forms GUI wrapper for **PDFtk** (PDF Toolkit). Provides a visual inter
 
   > Download PDFtk from: [pdftk.com](https://www.pdftk.com/) or [pdflabs.com](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/)
 
+- **libiconv2.dll** – place it in the same directory as `pdftk.exe` (required by pdftk.exe; without it pdftk fails to start with a "missing DLL" error)
 - **pdf_icon.ico** – place it in the same directory as `PDFTk_Gui.exe` (required for the application icon)
 
 ## Building from Source
@@ -36,12 +37,13 @@ Output: `bin\Release\PDFTk_Gui.exe`
 After compilation, make sure the following files are present in the output directory (`bin\Release\`):
 - `PDFTk_Gui.exe` (compiled application)
 - `pdftk.exe` (PDFtk command-line tool)
+- `libiconv2.dll` (required by pdftk.exe)
 - `pdf_icon.ico` (application icon)
 
 ## Installation
 
 1. Build from source (see above) or download the latest release.
-2. Copy `pdftk.exe` and `pdf_icon.ico` to the same folder as `PDFTk_Gui.exe`.
+2. Copy `pdftk.exe`, `libiconv2.dll` and `pdf_icon.ico` to the same folder as `PDFTk_Gui.exe`.
 3. Run `PDFTk_Gui.exe`.
 
 ## Usage
